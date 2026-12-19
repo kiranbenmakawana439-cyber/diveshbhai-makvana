@@ -3,169 +3,157 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>divesh.m Gaming</title>
+<title>dives h.m Gaming</title>
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+ background:#080b12;
+ color:white;
+ font-family:Arial,sans-serif;
 }
 
-body {
-  background: #080b18;
-  color: white;
-  font-family: Arial, sans-serif;
+header{
+ background:#111827;
+ padding:20px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:12px;
+ border-bottom:2px solid #ff5722;
 }
 
-header {
-  background: #11172b;
-  padding: 20px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-  border-bottom: 2px solid #00eaff;
+.logo{
+ color:#ff5722;
+ font-size:25px;
+ font-weight:bold;
 }
 
-.logo {
-  font-size: 26px;
-  font-weight: bold;
-  color: #00eaff;
+nav a{
+ color:white;
+ text-decoration:none;
+ margin:8px;
 }
 
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 10px;
-  font-weight: bold;
+nav a:hover{color:#ff5722}
+
+.hero{
+ text-align:center;
+ padding:65px 15px;
+ background:linear-gradient(135deg,#240b12,#101a35);
 }
 
-nav a:hover {
-  color: #00eaff;
+.hero h1{
+ font-size:38px;
+ color:#ff5722;
+ margin-bottom:15px;
 }
 
-.hero {
-  text-align: center;
-  padding: 85px 20px;
-  background: linear-gradient(135deg,#101a40,#251044);
+.hero p{color:#ddd;margin-bottom:20px}
+
+.btn{
+ background:#ff5722;
+ border:0;
+ padding:12px 23px;
+ border-radius:7px;
+ color:white;
+ font-weight:bold;
+ cursor:pointer;
 }
 
-.hero h1 {
-  font-size: 45px;
-  margin-bottom: 15px;
-  color: #00eaff;
+section{padding:35px 6%}
+
+h2{
+ text-align:center;
+ color:#ff5722;
+ margin-bottom:25px;
 }
 
-.hero p {
-  font-size: 18px;
-  color: #ddd;
-  margin-bottom: 25px;
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+ gap:15px;
 }
 
-.btn {
-  display: inline-block;
-  padding: 13px 25px;
-  background: #00eaff;
-  color: #080b18;
-  border: none;
-  border-radius: 8px;
-  font-weight: bold;
-  cursor: pointer;
-  text-decoration: none;
+.card{
+ background:#171e2d;
+ border:1px solid #343e50;
+ border-radius:12px;
+ padding:23px;
+ text-align:center;
 }
 
-section {
-  padding: 45px 7%;
+.card .emoji{font-size:45px;margin-bottom:10px}
+
+.game{
+ max-width:850px;
+ margin:auto;
+ background:#151c2b;
+ padding:15px;
+ border:1px solid #ff5722;
+ border-radius:12px;
 }
 
-h2 {
-  text-align: center;
-  color: #00eaff;
-  margin-bottom: 30px;
-  font-size: 30px;
+.stats{
+ display:flex;
+ justify-content:space-around;
+ padding:12px;
+ color:#ffb08e;
+ font-weight:bold;
+ flex-wrap:wrap;
+ gap:10px;
 }
 
-.games {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 22px;
+canvas{
+ width:100%;
+ display:block;
+ background:#101c27;
+ border:2px solid #35485a;
+ border-radius:8px;
+ touch-action:none;
 }
 
-.card {
-  background: #151c32;
-  border: 1px solid #263a5d;
-  padding: 25px;
-  text-align: center;
-  border-radius: 15px;
-  transition: 0.3s;
+.controls{
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ gap:12px;
+ margin:15px 0;
+ flex-wrap:wrap;
 }
 
-.card:hover {
-  transform: translateY(-7px);
-  border-color: #00eaff;
+.controls button{
+ width:55px;
+ height:48px;
+ font-size:22px;
+ border:0;
+ border-radius:8px;
+ background:#263449;
+ color:white;
+ touch-action:none;
 }
 
-.emoji {
-  font-size: 55px;
-  margin-bottom: 15px;
+.controls .fire{background:#e64a19}
+
+.instructions{
+ text-align:center;
+ color:#ccc;
+ line-height:1.8;
+ margin:15px 0;
 }
 
-.card h3 {
-  margin-bottom: 12px;
+footer{
+ background:#111827;
+ padding:25px;
+ text-align:center;
+ color:#aaa;
 }
 
-.card p {
-  color: #bbb;
-  margin-bottom: 20px;
-}
-
-.game-box {
-  background: #151c32;
-  padding: 25px;
-  max-width: 550px;
-  margin: auto;
-  text-align: center;
-  border-radius: 15px;
-  border: 1px solid #00eaff;
-}
-
-#target {
-  font-size: 65px;
-  margin: 20px;
-}
-
-#score {
-  color: #00eaff;
-  font-size: 28px;
-  margin: 15px;
-}
-
-footer {
-  background: #11172b;
-  text-align: center;
-  padding: 25px;
-  color: #aaa;
-  border-top: 2px solid #00eaff;
-}
-
-button {
-  font-size: 16px;
-}
-
-@media(max-width:600px) {
-  .hero h1 {
-    font-size: 32px;
-  }
-
-  header {
-    justify-content: center;
-  }
-
-  nav {
-    text-align: center;
-  }
+@media(max-width:600px){
+ .hero h1{font-size:28px}
+ nav{width:100%;text-align:center}
 }
 </style>
 </head>
@@ -173,134 +161,346 @@ button {
 <body>
 
 <header>
-  <div class="logo">🎮 divesh.m</div>
-
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#games">Games</a>
-    <a href="#play">Play</a>
-    <a href="#about">About</a>
-  </nav>
+ <div class="logo">🔥 dives h.m GAMING</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#games">Games</a>
+  <a href="#arena">Play</a>
+  <a href="#about">About</a>
+ </nav>
 </header>
 
 <div class="hero" id="home">
-  <h1>WELCOME TO DIVESH.M GAMING</h1>
-  <p>Your Gaming World Starts Here!</p>
-  <a href="#games" class="btn">Explore Games</a>
+ <h1>WELCOME TO DIVES H.M</h1>
+ <p>YOUR GAMING WORLD STARTS HERE!</p>
+ <a href="#arena"><button class="btn">PLAY NOW 🎮</button></a>
 </div>
 
 <section id="games">
-  <h2>🎮 Our Games</h2>
-
-  <div class="games">
-
-    <div class="card">
-      <div class="emoji">🐍</div>
-      <h3>Snake Game</h3>
-      <p>Enjoy the classic snake game.</p>
-      <button class="btn" onclick="openGame()">Play Now</button>
-    </div>
-
-    <div class="card">
-      <div class="emoji">🏎️</div>
-      <h3>Car Racing</h3>
-      <p>Get ready for a racing adventure.</p>
-      <button class="btn" onclick="alert('Car Racing Coming Soon!')">Coming Soon</button>
-    </div>
-
-    <div class="card">
-      <div class="emoji">🎯</div>
-      <h3>Target Challenge</h3>
-      <p>Test your speed and reflexes.</p>
-      <a href="#play" class="btn">Play Now</a>
-    </div>
-
+ <h2>🔥 GAMING ZONE</h2>
+ <div class="cards">
+  <div class="card">
+   <div class="emoji">🎯</div>
+   <h3>Battle Arena</h3>
+   <p>Play your own arcade battle game.</p>
   </div>
+  <div class="card">
+   <div class="emoji">🏎️</div>
+   <h3>Car Racing</h3>
+   <p>Coming Soon!</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🐍</div>
+   <h3>Snake Game</h3>
+   <p>Coming Soon!</p>
+  </div>
+ </div>
 </section>
 
-<section id="play">
-  <h2>🎯 Target Challenge</h2>
+<section id="arena">
+ <h2>🎮 BATTLE ARENA</h2>
 
-  <div class="game-box">
-    <h3>Click the Target!</h3>
-    <p>Press Start and click the target as many times as possible in 15 seconds.</p>
-
-    <div id="score">Score: 0</div>
-    <div id="target">🎯</div>
-    <h3 id="timer">Time: 15</h3>
-    <br>
-    <button class="btn" id="start" onclick="startGame()">Start Game</button>
-    <button class="btn" id="hit" onclick="hitTarget()" disabled>HIT!</button>
-    <p id="message" style="margin-top:20px;color:#00eaff;"></p>
+ <div class="game">
+  <div class="stats">
+   <span id="score">Score: 0</span>
+   <span id="health">Lives: 3</span>
+   <span id="time">Time: 60</span>
   </div>
+
+  <canvas id="arenaCanvas" width="800" height="450"></canvas>
+
+  <div class="instructions">
+   Move: Arrow Keys / WASD<br>
+   Shoot: Click or tap on the game screen<br>
+   Mobile: Use the direction buttons below.
+  </div>
+
+  <div class="controls">
+   <button data-dir="up">⬆️</button>
+   <button data-dir="left">⬅️</button>
+   <button data-dir="down">⬇️</button>
+   <button data-dir="right">➡️</button>
+   <button class="fire" id="fire">🔥</button>
+  </div>
+
+  <div style="text-align:center">
+   <button class="btn" id="start">START GAME</button>
+   <p id="message" style="margin-top:15px;color:#ff9b75">
+    Press Start to Play!
+   </p>
+  </div>
+ </div>
 </section>
 
 <section id="about">
-  <h2>About Us</h2>
-  <div class="game-box">
-    <p>
-      Welcome to divesh.m Gaming!
-      This is our gaming website where you can
-      enjoy fun games and challenges.
-      Keep Playing and Have Fun!
-    </p>
-  </div>
+ <h2>ABOUT US</h2>
+ <div class="card">
+  Welcome to dives h.m Gaming!
+  <br><br>
+  Play games, enjoy challenges and improve your score.
+ </div>
 </section>
 
 <footer>
-  <p>© 2026 divesh.m Gaming | All Rights Reserved</p>
-  <p>Made with ❤️ for Gamers</p>
+ © 2026 dives h.m Gaming
+ <br><br>
+ Made for Gamers ❤️
 </footer>
 
 <script>
-let score = 0;
-let time = 15;
+const canvas=document.getElementById("arenaCanvas");
+const ctx=canvas.getContext("2d");
+
+let player={x:400,y:225,r:15,speed:4};
+let enemies=[];
+let bullets=[];
+let score=0;
+let lives=3;
+let time=60;
+let running=false;
+let lastSpawn=0;
+let lastShot=0;
+let keys={};
 let interval;
-let playing = false;
+let animation;
 
-function openGame() {
-  alert("Snake Game will be added soon!");
+function updateStats(){
+ document.getElementById("score").textContent="Score: "+score;
+ document.getElementById("health").textContent="Lives: "+lives;
+ document.getElementById("time").textContent="Time: "+time;
 }
 
-function startGame() {
-  clearInterval(interval);
+function drawPlayer(){
+ ctx.fillStyle="#00e5ff";
+ ctx.beginPath();
+ ctx.arc(player.x,player.y,player.r,0,Math.PI*2);
+ ctx.fill();
 
-  score = 0;
-  time = 15;
-  playing = true;
-
-  document.getElementById("score").innerText = "Score: 0";
-  document.getElementById("timer").innerText = "Time: 15";
-  document.getElementById("message").innerText = "Game Started!";
-  document.getElementById("hit").disabled = false;
-  document.getElementById("start").disabled = true;
-
-  interval = setInterval(function() {
-    time--;
-    document.getElementById("timer").innerText = "Time: " + time;
-
-    if(time <= 0) {
-      clearInterval(interval);
-      playing = false;
-
-      document.getElementById("hit").disabled = true;
-      document.getElementById("start").disabled = false;
-      document.getElementById("message").innerText =
-        "Game Over! Your Score: " + score;
-    }
-  },1000);
+ ctx.fillStyle="white";
+ ctx.beginPath();
+ ctx.arc(player.x+5,player.y-4,3,0,Math.PI*2);
+ ctx.fill();
 }
 
-function hitTarget() {
-  if(!playing) return;
+function draw(){
+ ctx.clearRect(0,0,800,450);
 
-  score++;
-  document.getElementById("score").innerText = "Score: " + score;
+ ctx.strokeStyle="#203448";
+ ctx.lineWidth=1;
 
-  let targets = ["🎯","⭐","💎","🔥","🎮"];
-  document.getElementById("target").innerText =
-    targets[Math.floor(Math.random()*targets.length)];
+ for(let x=0;x<800;x+=40){
+  ctx.beginPath();
+  ctx.moveTo(x,0);
+  ctx.lineTo(x,450);
+  ctx.stroke();
+ }
+
+ for(let y=0;y<450;y+=40){
+  ctx.beginPath();
+  ctx.moveTo(0,y);
+  ctx.lineTo(800,y);
+  ctx.stroke();
+ }
+
+ drawPlayer();
+
+ enemies.forEach(e=>{
+  ctx.fillStyle="#ff4b42";
+  ctx.beginPath();
+  ctx.arc(e.x,e.y,e.r,0,Math.PI*2);
+  ctx.fill();
+ });
+
+ bullets.forEach(b=>{
+  ctx.fillStyle="#ffd54a";
+  ctx.beginPath();
+  ctx.arc(b.x,b.y,5,0,Math.PI*2);
+  ctx.fill();
+ });
 }
+
+function shoot(targetX,targetY){
+ if(!running)return;
+
+ let now=Date.now();
+ if(now-lastShot<250)return;
+ lastShot=now;
+
+ let dx=targetX-player.x;
+ let dy=targetY-player.y;
+ let distance=Math.hypot(dx,dy)||1;
+
+ bullets.push({
+  x:player.x,
+  y:player.y,
+  vx:dx/distance*9,
+  vy:dy/distance*9
+ });
+}
+
+canvas.addEventListener("pointerdown",e=>{
+ let rect=canvas.getBoundingClientRect();
+ let x=(e.clientX-rect.left)*800/rect.width;
+ let y=(e.clientY-rect.top)*450/rect.height;
+ shoot(x,y);
+});
+
+function spawnEnemy(){
+ let side=Math.floor(Math.random()*4);
+ let x=side===0?0:side===1?800:Math.random()*800;
+ let y=side===2?0:side===3?450:Math.random()*450;
+
+ enemies.push({x,y,r:13,speed:1.2+Math.random()});
+}
+
+function movePlayer(){
+ if(keys["ArrowUp"]||keys["w"])player.y-=player.speed;
+ if(keys["ArrowDown"]||keys["s"])player.y+=player.speed;
+ if(keys["ArrowLeft"]||keys["a"])player.x-=player.speed;
+ if(keys["ArrowRight"]||keys["d"])player.x+=player.speed;
+
+ player.x=Math.max(15,Math.min(785,player.x));
+ player.y=Math.max(15,Math.min(435,player.y));
+}
+
+function gameLoop(){
+ if(!running)return;
+
+ movePlayer();
+
+ let now=Date.now();
+
+ if(now-lastSpawn>1300){
+  spawnEnemy();
+  lastSpawn=now;
+ }
+
+ enemies.forEach(e=>{
+  let dx=player.x-e.x;
+  let dy=player.y-e.y;
+  let d=Math.hypot(dx,dy)||1;
+
+  e.x+=dx/d*e.speed;
+  e.y+=dy/d*e.speed;
+
+  if(d<player.r+e.r){
+   e.hit=true;
+   lives--;
+   updateStats();
+   if(lives<=0)endGame("Game Over!");
+  }
+ });
+
+ enemies=enemies.filter(e=>!e.hit);
+
+ bullets.forEach(b=>{
+  b.x+=b.vx;
+  b.y+=b.vy;
+ });
+
+ bullets=bullets.filter(b=>
+  b.x>0&&b.x<800&&b.y>0&&b.y<450
+ );
+
+ bullets.forEach(b=>{
+  enemies.forEach(e=>{
+   if(!e.hit&&Math.hypot(b.x-e.x,b.y-e.y)<e.r+5){
+    e.hit=true;
+    b.hit=true;
+    score+=10;
+   }
+  });
+ });
+
+ bullets=bullets.filter(b=>!b.hit);
+ enemies=enemies.filter(e=>!e.hit);
+
+ updateStats();
+ draw();
+
+ animation=requestAnimationFrame(gameLoop);
+}
+
+function endGame(message){
+ running=false;
+ clearInterval(interval);
+ cancelAnimationFrame(animation);
+ document.getElementById("message").textContent=
+  message+" Final Score: "+score;
+ document.getElementById("start").disabled=false;
+}
+
+function startGame(){
+ cancelAnimationFrame(animation);
+ clearInterval(interval);
+
+ score=0;
+ lives=3;
+ time=60;
+ enemies=[];
+ bullets=[];
+ player={x:400,y:225,r:15,speed:4};
+ running=true;
+ lastSpawn=Date.now();
+ lastShot=0;
+
+ document.getElementById("start").disabled=true;
+ document.getElementById("message").textContent="Game Started!";
+ updateStats();
+ draw();
+
+ interval=setInterval(()=>{
+  if(!running)return;
+  time--;
+  updateStats();
+
+  if(time<=0)endGame("Time Up!");
+ },1000);
+
+ gameLoop();
+}
+
+document.getElementById("start").onclick=startGame;
+
+document.addEventListener("keydown",e=>{
+ keys[e.key]=true;
+
+ if(["ArrowUp","ArrowDown","ArrowLeft","ArrowRight"].includes(e.key)){
+  e.preventDefault();
+ }
+});
+
+document.addEventListener("keyup",e=>{
+ keys[e.key]=false;
+});
+
+document.querySelectorAll("[data-dir]").forEach(btn=>{
+ let dir=btn.dataset.dir;
+ let key={
+  up:"ArrowUp",
+  down:"ArrowDown",
+  left:"ArrowLeft",
+  right:"ArrowRight"
+ }[dir];
+
+ btn.addEventListener("pointerdown",e=>{
+  e.preventDefault();
+  keys[key]=true;
+ });
+
+ ["pointerup","pointerleave","pointercancel"].forEach(event=>{
+  btn.addEventListener(event,()=>keys[key]=false);
+ });
+});
+
+document.getElementById("fire").onclick=()=>{
+ if(running){
+  let target=enemies[0];
+  if(target)shoot(target.x,target.y);
+ }
+};
+
+draw();
 </script>
 
 </body>
