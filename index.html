@@ -1,116 +1,307 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>12th Commerce Study Hub</title>
+<title>divesh.m Gaming</title>
 
-<link rel="stylesheet" href="style.css">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080b18;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #11172b;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-bottom: 2px solid #00eaff;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #00eaff;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #00eaff;
+}
+
+.hero {
+  text-align: center;
+  padding: 85px 20px;
+  background: linear-gradient(135deg,#101a40,#251044);
+}
+
+.hero h1 {
+  font-size: 45px;
+  margin-bottom: 15px;
+  color: #00eaff;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #ddd;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 25px;
+  background: #00eaff;
+  color: #080b18;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+section {
+  padding: 45px 7%;
+}
+
+h2 {
+  text-align: center;
+  color: #00eaff;
+  margin-bottom: 30px;
+  font-size: 30px;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+}
+
+.card {
+  background: #151c32;
+  border: 1px solid #263a5d;
+  padding: 25px;
+  text-align: center;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: #00eaff;
+}
+
+.emoji {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #bbb;
+  margin-bottom: 20px;
+}
+
+.game-box {
+  background: #151c32;
+  padding: 25px;
+  max-width: 550px;
+  margin: auto;
+  text-align: center;
+  border-radius: 15px;
+  border: 1px solid #00eaff;
+}
+
+#target {
+  font-size: 65px;
+  margin: 20px;
+}
+
+#score {
+  color: #00eaff;
+  font-size: 28px;
+  margin: 15px;
+}
+
+footer {
+  background: #11172b;
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
+  border-top: 2px solid #00eaff;
+}
+
+button {
+  font-size: 16px;
+}
+
+@media(max-width:600px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    text-align: center;
+  }
+}
+</style>
 </head>
 
 <body>
 
 <header>
-<h1>📚 12th Commerce Study Hub</h1>
-<p>Learn | Practice | Download Notes</p>
+  <div class="logo">🎮 divesh.m</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#games">Games</a>
+    <a href="#play">Play</a>
+    <a href="#about">About</a>
+  </nav>
 </header>
 
-<nav>
-<a href="index.html">Home</a>
-<a href="accountancy.html">Accountancy</a>
-<a href="economics.html">Economics</a>
-<a href="business.html">Business</a>
-<a href="statistics.html">Statistics</a>
-<a href="english.html">English</a>
-<a href="contact.html">Contact</a>
-</nav>
+<div class="hero" id="home">
+  <h1>WELCOME TO DIVESH.M GAMING</h1>
+  <p>Your Gaming World Starts Here!</p>
+  <a href="#games" class="btn">Explore Games</a>
+</div>
 
-<section class="hero">
-<h2>Welcome Students 👋</h2>
-<p>Download Notes, Watch Videos, Practice MCQs and Prepare for Board Exams.</p>
+<section id="games">
+  <h2>🎮 Our Games</h2>
 
-<a href="notes.html">
-<button>📥 Download Notes</button>
-</a>
+  <div class="games">
 
-<a href="mcq.html">
-<button>📝 Start MCQ Quiz</button>
-</a>
+    <div class="card">
+      <div class="emoji">🐍</div>
+      <h3>Snake Game</h3>
+      <p>Enjoy the classic snake game.</p>
+      <button class="btn" onclick="openGame()">Play Now</button>
+    </div>
 
+    <div class="card">
+      <div class="emoji">🏎️</div>
+      <h3>Car Racing</h3>
+      <p>Get ready for a racing adventure.</p>
+      <button class="btn" onclick="alert('Car Racing Coming Soon!')">Coming Soon</button>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🎯</div>
+      <h3>Target Challenge</h3>
+      <p>Test your speed and reflexes.</p>
+      <a href="#play" class="btn">Play Now</a>
+    </div>
+
+  </div>
 </section>
 
-<section class="subjects">
+<section id="play">
+  <h2>🎯 Target Challenge</h2>
 
-<div class="card">
-<h2>📘 Accountancy</h2>
-<p>Notes, Solutions & MCQs</p>
-<a href="accountancy.html"><button>Open</button></a>
-</div>
+  <div class="game-box">
+    <h3>Click the Target!</h3>
+    <p>Press Start and click the target as many times as possible in 15 seconds.</p>
 
-<div class="card">
-<h2>📗 Economics</h2>
-<p>Chapter-wise Notes</p>
-<a href="economics.html"><button>Open</button></a>
-</div>
-
-<div class="card">
-<h2>📙 Business Administration</h2>
-<p>Important Questions</p>
-<a href="business.html"><button>Open</button></a>
-</div>
-
-<div class="card">
-<h2>📊 Statistics</h2>
-<p>Examples & Practice</p>
-<a href="statistics.html"><button>Open</button></a>
-</div>
-
-<div class="card">
-<h2>📕 English</h2>
-<p>Grammar & Writing Skills</p>
-<a href="english.html"><button>Open</button></a>
-</div>
-
+    <div id="score">Score: 0</div>
+    <div id="target">🎯</div>
+    <h3 id="timer">Time: 15</h3>
+    <br>
+    <button class="btn" id="start" onclick="startGame()">Start Game</button>
+    <button class="btn" id="hit" onclick="hitTarget()" disabled>HIT!</button>
+    <p id="message" style="margin-top:20px;color:#00eaff;"></p>
+  </div>
 </section>
 
-<section class="extra">
-
-<h2>📚 Study Resources</h2>
-
-<a href="papers.html"><button>📄 Previous Year Papers</button></a>
-
-<a href="videos.html"><button>🎥 Video Lectures</button></a>
-
-<a href="important-pdfs.html"><button>📥 Important PDFs</button></a>
-
+<section id="about">
+  <h2>About Us</h2>
+  <div class="game-box">
+    <p>
+      Welcome to divesh.m Gaming!
+      This is our gaming website where you can
+      enjoy fun games and challenges.
+      Keep Playing and Have Fun!
+    </p>
+  </div>
 </section>
 
 <footer>
-<p>© 2026 12th Commerce Study Hub | Made by diveshbhai makvana</p>
+  <p>© 2026 divesh.m Gaming | All Rights Reserved</p>
+  <p>Made with ❤️ for Gamers</p>
 </footer>
 
-<script src="script.js"></script>
+<script>
+let score = 0;
+let time = 15;
+let interval;
+let playing = false;
+
+function openGame() {
+  alert("Snake Game will be added soon!");
+}
+
+function startGame() {
+  clearInterval(interval);
+
+  score = 0;
+  time = 15;
+  playing = true;
+
+  document.getElementById("score").innerText = "Score: 0";
+  document.getElementById("timer").innerText = "Time: 15";
+  document.getElementById("message").innerText = "Game Started!";
+  document.getElementById("hit").disabled = false;
+  document.getElementById("start").disabled = true;
+
+  interval = setInterval(function() {
+    time--;
+    document.getElementById("timer").innerText = "Time: " + time;
+
+    if(time <= 0) {
+      clearInterval(interval);
+      playing = false;
+
+      document.getElementById("hit").disabled = true;
+      document.getElementById("start").disabled = false;
+      document.getElementById("message").innerText =
+        "Game Over! Your Score: " + score;
+    }
+  },1000);
+}
+
+function hitTarget() {
+  if(!playing) return;
+
+  score++;
+  document.getElementById("score").innerText = "Score: " + score;
+
+  let targets = ["🎯","⭐","💎","🔥","🎮"];
+  document.getElementById("target").innerText =
+    targets[Math.floor(Math.random()*targets.length)];
+}
+</script>
 
 </body>
 </html>
-<a href="login.html">🔐 Login</a>
-<a href="dashboard.html">📊 Dashboard</a>
-<section class="hero">
-
-<h2>🔍 Search Subject</h2>
-
-<input
-type="text"
-id="search"
-placeholder="Search Subject..."
-onkeyup="searchSubject()">
-
-</section>
-<a href="planner.html">📅 Planner</a>
-<a href="leaderboard.html">🏆 Leaderboard</a>
-<a href="profile.html">👤 Profile</a>
-<a href="settings.html">⚙️ Settings</a>
-<a href="assistant.html">🤖 AI Assistant</a>
-<a href="chat.html">💬 Live Chat</a>
-<a href="student-profile.html">👤 Profile</a>
-<a href="online-exam.html">📝 Online Exam</a>
